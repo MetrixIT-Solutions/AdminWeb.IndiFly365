@@ -1,0 +1,52 @@
+{
+  "caadPostAdminUserLoginAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/login",
+  "caadPostUserForgotPasswordAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/forgot-password",
+  "caadPostUserOtpVerificationAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/forgot-password/otp-verify",
+  "caadPostUserResetPasswordAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/reset/password",
+
+  "caadPostAdminUsersListAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/users/list",
+  "caadPostAdminUserCreateAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/create",
+  "caadPostAdminUserDetailsUpdateAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/update/",
+  "caadPostAdminUserViewAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/view/",
+  "caadPutAdminUserStatusUpdateAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/status/update",
+  "caadPutAdminUserPasswordUpdateAPI": "https://inf365api.indifly365.com/admnusers/inf365/admin/user/password/update",
+
+  "caPostAdminSupTcktListAPI": "https://inf365api.indifly365.com/adcusupport/inf365/admin/users/sprt/list",
+  "caPutAdminSupTcktUpdateAPI": "https://inf365api.indifly365.com/adcusupport/inf365/admin/users/sprt/status/Update",
+  "caPostAdminSupTcktCreateAPI": "https://inf365api.indifly365.com/adcusupport/inf365/admin/users/sprt/create",
+  "caPutAdminSupTcktDetailsUpdateAPI": "https://inf365api.indifly365.com/adcusupport/inf365/admin/users/sprt/details/Update/",
+  "caadPostAdminSupTcktViewAPI": "https://inf365api.indifly365.com/adcusupport/inf365/admin/users/sprt/details/view/",
+  "caPostAdminSupTcktLifeCycleListAPI": "https://inf365api.indifly365.com/adcusupport/inf365/admin/users/sprt/lifecycles/list",
+
+  "postPincodesDataAPI": "https://inf365api.indifly365.com/admnusers/kmv/pincodes/data/",
+
+  "caadPostAdminCustomerListAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/list",
+  "caadPostAdminCustomerCreateAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/create",
+  "caadPostAdminCustomerDetailsUpdateAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/update/",
+  "caadPostAdminCustomerViewAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/view/",
+  "caadPutAdminCustomerStatusUpdateAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/status/update",
+  "caadPutAdminCustomerPasswordUpdateAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/password/update",
+
+  "caadPostAdminCustomerBookingListApi": "https://inf365api.indifly365.com/adcubookings/inf365/admin/cust/bookings/list",
+  "caadPostAdminCustomerBookingCancelApi": "https://inf365api.indifly365.com/adcubookings/inf365/admin/cust/bookings/cancel/status",
+  "caadUserBookingsCountAPI": "https://inf365api.indifly365.com/adcubookings/inf365/admin/custs/flights/bookings/dashboard/count",
+  "caadUserBookingsCountByDateAPI": "https://inf365api.indifly365.com/adcubookings/inf365/admin/custs/flights/booking/count/by/datetype",
+  "caadCustsFlightBookingsListAPI": "https://inf365api.indifly365.com/adcubookings/inf365/admin/custs/flights/booking/list",
+  "caadCustsSendBkngConfirmationMailAPI": "https://inf365api.indifly365.com/adcubookings/inf365/admin/custs/send/booking/confirmation/mail",
+
+  "caadPostAdminCustomerOffersAPI": "https://inf365api.indifly365.com/admnusers/inf365/cust/offers/list",
+  "caadPostAdminCustomerOffersCreateAPI": "https://inf365api.indifly365.com/admnusers/inf365/cust/offers/create",
+  "caadPostAdminCustomerOffersStatusUpdateAPI": "https://inf365api.indifly365.com/admnusers/inf365/cust/offers/status/update",
+  "caadPostAdminCustomerOffersViewAPI": "https://inf365api.indifly365.com/admnusers/inf365/cust/offers/view",
+  "caadPostAdminCustomerOffersUpdateAPI": "https://inf365api.indifly365.com/admnusers/inf365/cust/offers/update",
+
+  "caadPostAdminCustomerContactsListAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cnct/list",
+  "caadPostAdminCustomerContactsStatusCountsAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/counts/by/status",
+  "caadPostAdminCustomerContactsStatusUpdateAPI": "https://inf365api.indifly365.com/adcustusers/inf365/admin/cust/status/update",
+
+  "caadPostAdminCustomerFlightSerachListAPI": "https://inf365api.indifly365.com/adcuflightsearch/inf365/admin/cust/flight/search/list",
+  "caadPostAdminCustomerFlightSerachCalnderListAPI": "https://inf365api.indifly365.com/adcuflightsearch/inf365/admin/cust/flight/search/calender/list",
+
+  "caadPostAdminCustomerTravallersListAPI": "https://inf365api.indifly365.com/adcutravelers/inf365/admin/user/travellers/list/"
+
+}

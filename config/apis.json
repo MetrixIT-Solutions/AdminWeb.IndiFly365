@@ -1,0 +1,52 @@
+{
+  "caadPostAdminUserLoginAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/login",
+  "caadPostUserForgotPasswordAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/forgot-password",
+  "caadPostUserOtpVerificationAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/forgot-password/otp-verify",
+  "caadPostUserResetPasswordAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/reset/password",
+
+  "caadPostAdminUsersListAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/users/list",
+  "caadPostAdminUserCreateAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/create",
+  "caadPostAdminUserDetailsUpdateAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/update/",
+  "caadPostAdminUserViewAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/view/",
+  "caadPutAdminUserStatusUpdateAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/status/update",
+  "caadPutAdminUserPasswordUpdateAPI": "https://infadapi.skillworksit.com/admnusers/inf365/admin/user/password/update",
+
+  "caPostAdminSupTcktListAPI": "https://infadapi.skillworksit.com/adcusupport/inf365/admin/users/sprt/list",
+  "caPutAdminSupTcktUpdateAPI": "https://infadapi.skillworksit.com/adcusupport/inf365/admin/users/sprt/status/Update",
+  "caPostAdminSupTcktCreateAPI": "https://infadapi.skillworksit.com/adcusupport/inf365/admin/users/sprt/create",
+  "caPutAdminSupTcktDetailsUpdateAPI": "https://infadapi.skillworksit.com/adcusupport/inf365/admin/users/sprt/details/Update/",
+  "caadPostAdminSupTcktViewAPI": "https://infadapi.skillworksit.com/adcusupport/inf365/admin/users/sprt/details/view/",
+  "caPostAdminSupTcktLifeCycleListAPI": "https://infadapi.skillworksit.com/adcusupport/inf365/admin/users/sprt/lifecycles/list",
+
+  "postPincodesDataAPI": "https://infadapi.skillworksit.com/admnusers/kmv/pincodes/data/",
+
+  "caadPostAdminCustomerListAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/list",
+  "caadPostAdminCustomerCreateAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/create",
+  "caadPostAdminCustomerDetailsUpdateAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/update/",
+  "caadPostAdminCustomerViewAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/view/",
+  "caadPutAdminCustomerStatusUpdateAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/status/update",
+  "caadPutAdminCustomerPasswordUpdateAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/password/update",
+
+  "caadPostAdminCustomerBookingListApi": "https://infadapi.skillworksit.com/adcubookings/inf365/admin/cust/bookings/list",
+  "caadPostAdminCustomerBookingCancelApi": "https://infadapi.skillworksit.com/adcubookings/inf365/admin/cust/bookings/cancel/status",
+  "caadUserBookingsCountAPI": "https://infadapi.skillworksit.com/adcubookings/inf365/admin/custs/flights/bookings/dashboard/count",
+  "caadUserBookingsCountByDateAPI": "https://infadapi.skillworksit.com/adcubookings/inf365/admin/custs/flights/booking/count/by/datetype",
+  "caadCustsFlightBookingsListAPI": "https://infadapi.skillworksit.com/adcubookings/inf365/admin/custs/flights/booking/list",
+  "caadCustsSendBkngConfirmationMailAPI": "https://infadapi.skillworksit.com/adcubookings/inf365/admin/custs/send/booking/confirmation/mail",
+
+  "caadPostAdminCustomerOffersAPI": "https://infadapi.skillworksit.com/admnusers/inf365/cust/offers/list",
+  "caadPostAdminCustomerOffersCreateAPI": "https://infadapi.skillworksit.com/admnusers/inf365/cust/offers/create",
+  "caadPostAdminCustomerOffersStatusUpdateAPI": "https://infadapi.skillworksit.com/admnusers/inf365/cust/offers/status/update",
+  "caadPostAdminCustomerOffersViewAPI": "https://infadapi.skillworksit.com/admnusers/inf365/cust/offers/view",
+  "caadPostAdminCustomerOffersUpdateAPI": "https://infadapi.skillworksit.com/admnusers/inf365/cust/offers/update",
+
+  "caadPostAdminCustomerContactsListAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cnct/list",
+  "caadPostAdminCustomerContactsStatusCountsAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/counts/by/status",
+  "caadPostAdminCustomerContactsStatusUpdateAPI": "https://infadapi.skillworksit.com/adcustusers/inf365/admin/cust/status/update",
+
+  "caadPostAdminCustomerFlightSerachListAPI": "https://infadapi.skillworksit.com/adcuflightsearch/inf365/admin/cust/flight/search/list",
+  "caadPostAdminCustomerFlightSerachCalnderListAPI": "https://infadapi.skillworksit.com/adcuflightsearch/inf365/admin/cust/flight/search/calender/list",
+
+  "caadPostAdminCustomerTravallersListAPI": "https://infadapi.skillworksit.com/adcutravelers/inf365/admin/user/travellers/list/"
+
+}
